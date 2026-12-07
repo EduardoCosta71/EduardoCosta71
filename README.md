@@ -1,65 +1,101 @@
-# Olá! Eu sou Eduardo. 👋
+# Olá! Eu sou Eduardo Costa Borges
 
+### Desenvolvedor Backend em formação | Estudante de Análise e Desenvolvimento de Sistemas
 
+Sou estudante de Análise e Desenvolvimento de Sistemas na Universidade Cruzeiro do Sul, com foco em desenvolvimento Backend.
 
-### 👨‍💻 Quem sou eu
+Tenho conhecimentos em Python, Flask, APIs REST e SQL Server, aplicados em projetos práticos de desenvolvimento de aplicações, integração com bancos de dados e construção de funcionalidades.
 
-Sou um profissional na área de Desenvolvimento de Software e Web, atualmente estudante de Análise e desenvolvimento de sistemas na Universidade Cruzeiro do Sul, sou apaixonado por criar soluções inovadoras e resolver problemas complexos. Atualmente, estou focado em aprimorar minhas habilidades e sempre em busca de novos desafios!
+Gosto de aprender novas tecnologias, desenvolver soluções e aprimorar minha lógica de programação por meio de projetos práticos.
 
-### Meu Portifolio
+Atualmente, busco uma oportunidade de estágio em Backend ou Desenvolvimento de Software para aplicar meus conhecimentos e continuar evoluindo profissionalmente.
 
-[Portifolio Eduardo Costa - Clique neste link](https://eduardocosta71.github.io/Meu-Portifolio/)
+---
 
+### Portfólio
 
+Confira meus projetos e minha trajetória de desenvolvimento:
 
-### 🛠️ Linguagens e Ferramentas
+[**Acessar meu portfólio**](https://eduardocosta71.github.io/Meu-Portifolio/)
 
-*  **Front-end:** HTML, CSS
+---
 
-*  **Back-end:** Python, Flask, Java(básico) e C(básico) - Lógica de programação e Algoritmos
-  
-*  **Data Base:** SQL Server
-  
-*  **Tecnologias:** Figma, Postman, vscode, Jira
+### Tecnologias e ferramentas
 
-*  **Outros:** Git, Metodologias Ágeis
+**Backend**
+- Python
+- Flask
+- APIs REST
 
-  <p> <img src="https://skillicons.dev/icons?i=html,css,js" /> </p>
+**Frontend**
+- HTML
+- CSS
+- JavaScript
 
-  <p> <img src="https://skillicons.dev/icons?i=flask" /> </p>
+**Banco de dados**
+- SQL Server
+- SQLite
 
-  <p> <img src="https://skillicons.dev/icons?i=mysql,sqlite" /> </p>*
+**Ferramentas**
+- Git e GitHub
+- Visual Studio Code
+- Visual Studio
+- Postman
+- Figma
+- Jira
 
-  <p> <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,postman,figma" /> </p>
+**Conhecimentos complementares**
+- Java básico
+- C básico
+- Lógica de programação e algoritmos
 
+<p>
+  <img src="https://skillicons.dev/icons?i=python,flask" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode,visualstudio,postman,figma" />
+</p>
 
+---
 
-### 🚀 Projetos em Destaque
+### Projetos em destaque
 
-* 🩺 [Projeto Protótipo Figma - Saúde Todos](https://www.figma.com/proto/zibqQMezoSgvcEaEFlSJLx/Sa%C3%BAdeTodos?node-id=259-226&t=sYzvRVFAVCJh10vg-1&starting-point-node-id=259%3A226) - Este protótipo do figma foi criado na aula da universidade cruzeiro do sul, foi criado com base nas aulas do professor Fábio que nos ensinou os príncipios da acessibilidades, UX e UI, Heurísticas, psicologia das cores, etc.
+**Monitoramento de APIs**
 
-* 🛒 [Ecommerce](https://github.com/EduardoCosta71/Ecommerce-Python-SQL-Flask) - Projeto de Ecommerce base, o projeto ainda segue em andamento, porém está 70% pronto, foi feito para treinar minha lógica backend e frontend criado desde o zero.
+Aplicação desenvolvida com Python e Flask para monitorar APIs por meio de requisições HTTP e identificar diferentes estados de resposta, como ONLINE, OFFLINE, ERRO_CLIENTE e ERRO_SERVIDOR.
 
+[Ver repositório](https://github.com/EduardoCosta71/Monitoramento-de-APIs-Python-Flask)
 
-### 📚 Atualmente estudando
+**Banco de Alimentos**
 
-🐍 Python e Flask
-🌐 Desenvolvimento de APIs REST
-🗄️ SQL e bancos de dados
-☕ Java e C
-🔧 Git e GitHub
-💻 Desenvolvimento Backend
+Projeto acadêmico desenvolvido em equipe, com foco na criação de um site para uma organização de banco de alimentos. Desenvolvido utilizando HTML, CSS e JavaScript.
 
+[Ver repositório](https://github.com/EduardoCosta71/Site-Banco-de-Alimentos)
 
-### 📫 Como me encontrar
+**DuTech — E-commerce**
 
-[![E-mail](https://img.shields.io/badge/-Email-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:eduardo.borges1304@gmail.com)](mailto:eduardo.borges1304@gmail.com)
+Projeto de e-commerce desenvolvido com Python, Flask e SQL Server. Possui funcionalidades de gerenciamento de usuários, catálogo de produtos, carrinho de compras e painel administrativo. Atualmente em desenvolvimento.
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://linkedin.com/in/eduardocostaborges)](https://linkedin.com/in/eduardocostaborges)
+[Ver repositório](https://github.com/EduardoCosta71/Ecommerce-Python-SQL-Flask)
 
-[![WhatsApp](https://img.shields.io/badge/-WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white&link=https://wa.me/11999999999)](https://wa.me/11999999999)
+---
 
-[![Dev.to](https://img.shields.io/badge/-Dev.to-0A0A0A?style=flat-square&logo=dev.to&logoColor=white&link=https://dev.to/eduardocostaborges)](https://dev.to/eduardocostaborges)
+### Atualmente estudando
 
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white&link=https://instagram.com/lcstdu_)](https://instagram.com/lcstdu_)
+- Python e desenvolvimento Backend
+- Flask e APIs REST
+- SQL e modelagem de bancos de dados
+- Lógica de programação e algoritmos
+- Java e C
+
+---
+
+### Contato
+
+- **E-mail:** eduardo.borges1304@gmail.com
+- **LinkedIn:** [linkedin.com/in/eduardocostaborges](https://linkedin.com/in/eduardocostaborges)
+- **Portfólio:** [eduardocosta71.github.io/Meu-Portifolio](https://eduardocosta71.github.io/Meu-Portifolio/)
 
