@@ -43,6 +43,7 @@ Confira meus projetos e minha trajetória de desenvolvimento:
 - Postman
 - Figma
 - Jira
+- n8n
 
 **Conhecimentos complementares**
 - Java básico
